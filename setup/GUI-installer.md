@@ -1,4 +1,5 @@
-Presentator comes with a small GUI installer. This type of installation is recommended in production environment.
+Presentator comes with a small GUI installer.
+This type of installation is suitable for production environment.
 
 1. Create a new database (with `utf8_general_ci` or `utf8_unicode_ci` collation).
 

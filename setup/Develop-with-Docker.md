@@ -1,4 +1,4 @@
-Creating a development environment with Docker is probably one of the easiest way to getting started with the project. 
+Creating a development environment with Docker is probably one of the easiest way to get started with the project. 
 
 > Make sure that you have installed **[Docker](https://docs.docker.com/install/)** and **[Docker Compose](https://docs.docker.com/compose/install/)**.
 
