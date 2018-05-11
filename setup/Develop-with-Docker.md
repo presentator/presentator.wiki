@@ -20,6 +20,8 @@ Creating a development environment with Docker is probably one of the easiest wa
     # start the project containers (nginx-proxy, mariadb, adminer and the application itself)
     docker-compose up
     
+    # --> open new terminal window in the same working directory...
+    
     # install app dependencies, db migrations, etc.
     ./docker/scripts/setup
     ```
