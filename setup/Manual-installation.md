@@ -3,7 +3,7 @@ This type of installation is suitable for both production and development setup.
 
 Before getting started make sure that you have checked the project [requirements](Requirements) and installed [Composer](https://getcomposer.org/).
 
-1. Clone or manually download the project repository
+1. Clone or download the project repository
     
     ```bash
     git clone https://github.com/ganigeorgiev/presentator.git
