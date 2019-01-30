@@ -2,7 +2,7 @@
 
     > If you prefer Ngnix you'll need to manually setup redirect rules pointing to `/app/web/index.php` and `api/web/index.php`)
 
-- _PHP 5.6-7.1_ with the following extensions:
+- _PHP 5.6-7.3_ with the following extensions:
 
     ```
     Reflection
